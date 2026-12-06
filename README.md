@@ -16,22 +16,9 @@ Your Seed. Your Control. Protect What Matters.
 Vault Guard is an Android crypto wallet app built around local key control and simple mobile access. Earlier versions were shared only with family and close friends, and starting with v3.17.8 we opened public distribution via GitHub Releases, continuing with **v3.17.9**.
 
 #### Download & Releases
-- Android APK (`v3.17.9`, `vault-guard.apk`): https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk 
-- Release Page (`v3.17.9`): https://github.com/vaultguard-inc/vault-guard/releases/tag/v3.17.9
+- Android APK (`vault-guard.apk`): https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk
 - Android Release Tag: https://github.com/vaultguard-inc/vault-guard/releases/tag/Android
 - iOS Release Tag: https://github.com/vaultguard-inc/vault-guard/releases/tag/IOS
-
-#### What's New in v3.17.9
-- **PWA-Style Layout & 2x2 Tabs:** Redesigned the main screen with a top header bar (brand logo, title, language selector, and `v3.17.9` badge), four main tabs (`Wallets`, `Seed Vault`, `Backup & Guide`, `Official Channels`), and a bottom version footer.
-- **4-Language Support:** Added multi-language switching across English, Korean (`한국어`), Simplified Chinese (`简体中文`), and Traditional Chinese (`繁體中文`), and updated the language picker dialog to match the dark theme.
-- **Backup & Guide Tab:** Separated vault JSON export/import and basic usage instructions into a dedicated tab.
-- **Core Features Preserved:** Kept support for 6 wallets, seed input popups, seed callback handling, AES-256-GCM local vault storage, and official channel links.
-
-#### Previous Updates
-- **v3.17.8 — Public Release & Localization Polish:** Opened public GitHub distribution, refined official channel links (YouTube, Telegram, GitHub), and polished multi-language guidance.
-- **v3.17.7 — Encrypted Local Seed Vault (`My Seed Vault`):** Added local AES-256-GCM encryption via Android KeyStore so entered seed phrases remain stored locally rather than sent to a server, along with vault password protection, search, item/all deletion, and password-verified decryption view.
-- **v3.17.6 — 6-Wallet Support & Seed Input UX:** Unified recovery phrase input dialogs across MetaMask, Trust Wallet, Ledger, Phantom, TokenPocket, and D'CENT (12/24 words), including Paste All, delimiter auto-distribution, clear inputs, and encryption progress feedback.
-- **v3.17.5 — App Icon & Dark Theme Refinement:** Updated app/wallet/channel icons and refined dark-themed cards, popups, and layout structure.
 
 #### Official Channels
 - Telegram Official: https://t.me/vaultguard_inc_app
@@ -71,22 +58,9 @@ As a solo developer who originally built this app for a small circle, developing
 Vault Guard는 기기 내 로컬 키 관리와 간편한 모바일 접근성을 중심으로 만든 안드로이드 암호화 지갑 앱입니다. 이전 버전까지는 가족과 주변 지인들에게만 공유해 왔으며, v3.17.8 버전부터 GitHub Releases를 통해 공개 배포를 시작했고 현재 **v3.17.9**로 업데이트되었습니다.
 
 #### 다운로드 및 릴리스
-- 안드로이드 APK (`v3.17.9`, `vault-guard.apk`): https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk 
-- 릴리스 페이지 (`v3.17.9`): https://github.com/vaultguard-inc/vault-guard/releases/tag/v3.17.9
+- 안드로이드 APK (`vault-guard.apk`): https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk
 - 안드로이드 릴리스 태그: https://github.com/vaultguard-inc/vault-guard/releases/tag/Android
 - iOS 릴리스 태그: https://github.com/vaultguard-inc/vault-guard/releases/tag/IOS
-
-#### v3.17.9 업데이트 내역
-- **PWA 스타일 레이아웃 & 2×2 탭 개편:** 상단 헤더(로고, 타이틀, 언어 선택기, `v3.17.9` 뱃지), 4개 탭(`Wallets`, `Seed Vault`, `Backup & Guide`, `Official Channels`), 하단 버전 푸터로 메인 화면을 구성했습니다.
-- **4개 언어 다국어 지원:** 영어, 한국어(`한국어`), 간체중문(`简体中文`), 번체중문(`繁體中文`) 전환을 지원하고, 언어 선택 팝업도 다크 테마로 통일했습니다.
-- **백업 및 가이드 탭 추가:** 암호화 보관함 JSON 내보내기/가져오기와 기본 이용 가이드를 별도 탭으로 분리했습니다.
-- **기존 핵심 기능 유지:** 6개 지갑 입력 팝업, 시드 콜백, AES-256-GCM 로컬 암호화 보관함 및 공식 채널 링크를 그대로 유지했습니다.
-
-#### 이전 업데이트 내역
-- **v3.17.8 — 공개 릴리스 & 다국어 정비:** GitHub 공개 배포를 시작하고 유튜브, 텔레그램, 깃허브 공식 채널 링크 연결 및 다국어 안내를 다듬었습니다.
-- **v3.17.7 — 로컬 암호화 시드 보관함(`My Seed Vault`) 도입:** 입력한 시드 구문이 서버로 전송되지 않고 기기 내 `AndroidKeyStore` 기반 AES-256-GCM으로 암호화 저장되도록 구성했으며, 비밀번호 설정/변경, 검색, 개별/전체 삭제 및 비밀번호 검증 후 복호화 보기 기능을 추가했습니다.
-- **v3.17.6 — 6종 지갑 지원 & 시드 입력 UX 개선:** `MetaMask`, `Trust Wallet`, `Ledger`, `Phantom`, `TokenPocket`, `D'CENT`(12/24단어) 입력 팝업을 통일하고 전체 붙여넣기(`Paste All`), 구분자 자동 분배, 전체 지우기 및 암호화 진행률 표시를 개선했습니다.
-- **v3.17.5 — 앱 아이콘 & 다크 테마 다듬기:** 앱·지갑·채널 아이콘을 정비하고 다크 톤 카드, 팝업, 레이아웃 구조를 다듬었습니다.
 
 #### 공식 채널
 - 텔레그램 오피셜: https://t.me/vaultguard_inc_app
@@ -126,22 +100,9 @@ Vault Guard는 기기 내 로컬 키 관리와 간편한 모바일 접근성을 
 Vault Guard 是一款以本地密钥管理和便捷移动端访问为核心的安卓加密钱包应用。此前仅面向家人和身边亲友共享，自 v3.17.8 版本起通过 GitHub Releases 开启公开分发，现已更新至 **v3.17.9**。
 
 #### 下载与发布链接
-- 安卓 APK（`v3.17.9`，`vault-guard.apk`）： https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk 
-- 发布页面（`v3.17.9`）： https://github.com/vaultguard-inc/vault-guard/releases/tag/v3.17.9
+- 安卓 APK（`vault-guard.apk`）： https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk
 - 安卓发布标签： https://github.com/vaultguard-inc/vault-guard/releases/tag/Android
 - iOS 发布标签： https://github.com/vaultguard-inc/vault-guard/releases/tag/IOS
-
-#### v3.17.9 更新内容
-- **PWA 风格布局与 2×2 标签页：** 重构主界面，加入顶部栏（品牌图标、标题、语言选择器、`v3.17.9` 徽章）、四大标签页（`Wallets`、`Seed Vault`、`Backup & Guide`、`Official Channels`）及底部版本栏。
-- **四语言支持：** 支持英语、韩语（`한국어`）、简体中文（`简体中文`）与繁体中文（`繁體中文`）切换，并将语言选择弹窗统一为暗色主题。
-- **新增备份与指南标签页：** 将保险库 JSON 导出/导入与基础使用说明整合至独立标签页。
-- **保留核心功能：** 完整保留 6 款钱包助记词输入弹窗、回调处理、AES-256-GCM 本地加密保险库及官方频道链接。
-
-#### 历史更新记录
-- **v3.17.8 — 公开发布与多语言优化：** 开启 GitHub 公开分发，完善 YouTube、Telegram、GitHub 官方链接及多语言提示。
-- **v3.17.7 — 本地加密助记词保险库（`My Seed Vault`）：** 基于 Android KeyStore 与 AES-256-GCM 在本地加密存储助记词，不上传服务器，并支持设置/修改密码、搜索、单条/全部删除及密码验证后解密查看。
-- **v3.17.6 — 6 款钱包支持与输入体验优化：** 统一 MetaMask、Trust Wallet、Ledger、Phantom、TokenPocket 与 D'CENT（12/24 词）输入弹窗，优化一键粘贴（`Paste All`）、分隔符自动分发、清空输入与加密进度提示。
-- **v3.17.5 — 应用图标与暗色主题优化：** 更新应用、钱包与频道图标，打磨暗色卡片、弹窗与整体布局结构。
 
 #### 官方频道
 - Telegram 官方频道： https://t.me/vaultguard_inc_app
@@ -181,22 +142,9 @@ Vault Guard 是一款以本地密钥管理和便捷移动端访问为核心的�
 Vault Guard 是一款以本機金鑰管理與便捷行動端存取為核心的 Android 加密錢包應用程式。先前僅向家人與身邊親友分享，自 v3.17.8 版本起透過 GitHub Releases 開啟公開發布，現已更新至 **v3.17.9**。
 
 #### 下載與發布連結
-- Android APK（`v3.17.9`，`vault-guard.apk`）： https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk 
-- 發布頁面（`v3.17.9`）： https://github.com/vaultguard-inc/vault-guard/releases/tag/v3.17.9
+- Android APK（`vault-guard.apk`）： https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk
 - Android 發布標籤： https://github.com/vaultguard-inc/vault-guard/releases/tag/Android
 - iOS 發布標籤： https://github.com/vaultguard-inc/vault-guard/releases/tag/IOS
-
-#### v3.17.9 更新內容
-- **PWA 風格版面與 2×2 分頁：** 重新整理主畫面，加入頂部列（品牌圖示、標題、語言選擇器、`v3.17.9` 徽章）、四大分頁（`Wallets`、`Seed Vault`、`Backup & Guide`、`Official Channels`）與底部版本列。
-- **四國語言支援：** 支援英文、韓文（`한국어`）、簡體中文（`简体中文`）與繁體中文（`繁體中文`）切換，並將語言選擇彈窗統一為深色主題。
-- **新增備份與指南分頁：** 將保險庫 JSON 匯出/匯入與基本使用說明整理至獨立分頁。
-- **保留核心功能：** 完整保留 6 款錢包助記詞輸入彈窗、回呼處理、AES-256-GCM 本機加密保險庫及官方頻道連結。
-
-#### 歷次更新紀錄
-- **v3.17.8 — 公開發布與多語系整理：** 開啟 GitHub 公開發布，調整 YouTube、Telegram、GitHub 官方連結及多語系說明。
-- **v3.17.7 — 本機加密助記詞保險庫（`My Seed Vault`）：** 透過 Android KeyStore 與 AES-256-GCM 在本機加密儲存助記詞，不上傳伺服器，並支援設定/變更密碼、搜尋、單筆/全部刪除及密碼驗證後解密檢視。
-- **v3.17.6 — 6 款錢包支援與輸入體驗改善：** 統整 MetaMask、Trust Wallet、Ledger、Phantom、TokenPocket 與 D'CENT（12/24 字）輸入彈窗，改善一鍵貼上（`Paste All`）、分隔字元自動分配、清除輸入與加密進度顯示。
-- **v3.17.5 — 應用程式圖示與深色主題微調：** 更新應用程式、錢包與頻道圖示，並整理深色卡片、彈窗與版面結構。
 
 #### 官方頻道
 - Telegram 官方頻道： https://t.me/vaultguard_inc_app
