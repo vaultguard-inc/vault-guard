@@ -24,17 +24,18 @@ Vault Guard is an Android crypto wallet app built around local key control and s
 - YouTube Official: https://www.youtube.com/@VaultGuard-inc
 
 #### Installation (Android)
-1. Download vault-guard.apk using the link above or from the Releases section of this repository.
-2. Open the downloaded .apk file on your Android device.
+1. Download `vault-guard.apk` using the link above or from the Releases section of this repository.
+2. Open the downloaded `.apk` file on your Android device.
 3. Allow installation from this source if prompted and complete the initial setup.
 
-#### iOS PWA (v1.0.0) & How to Use
+#### iOS PWA (v1.0.0) & Detailed Guide
 As a solo developer who originally built this app for a small circle, developing a native iOS app has clear limitations, and differences from Android mean my knowledge and technical experience on iOS are limited. However, since many people around me use Android and asked for access, I found a practical alternative and provided it as a PWA. The iOS PWA version is **1.0.0**.
 
-1. Open the iOS PWA link in Safari on your iPhone or iPad (`https://vault-guard-ios.onrender.com/`).
-2. Tap the **Share** button in Safari and select **Add to Home Screen** to install it like an app.
-3. Launch **Vault Guard** from your Home Screen, select a wallet under **Wallets**, enter your recovery phrase, and set a password of at least 6 characters.
-4. Check or unlock your encrypted entries anytime in **Seed Vault**, or export/import a backup file in **Backup**.
+1. **Open in Safari:** Open the **Safari** app on your iPhone or iPad and go to `https://vault-guard-ios.onrender.com/`. Avoid in-app browsers inside messengers or third-party apps so the install menu appears properly.
+2. **Tap the Share button:** Tap the **Share** icon (square with an arrow pointing up) at the bottom or top of Safari.
+3. **Add to Home Screen:** Scroll down inside the share menu and tap **Add to Home Screen**.
+4. **Confirm Add:** Tap **Add** in the top-right corner to place the **Vault Guard** icon on your Home Screen.
+5. **Register & Manage:** Launch **Vault Guard** from your Home Screen, pick a wallet under **Wallets**, enter your recovery phrase, and set a password of at least 6 characters. Review or lock saved entries in **Seed Vault**, or export/import a backup file in **Backup**.
 
 #### Security & Integrity
 - Local Storage Only: Private keys and recovery phrases stay locally on your device and are never sent to external servers.
@@ -61,17 +62,18 @@ Vault Guard는 기기 내 로컬 키 관리와 간편한 모바일 접근성을 
 - 유튜브 오피셜: https://www.youtube.com/@VaultGuard-inc
 
 #### 설치 방법 (안드로이드)
-1. 위 링크 또는 저장소의 Releases 영역에서 vault-guard.apk를 받습니다.
-2. 안드로이드 기기에서 내려받은 .apk 파일을 엽니다.
+1. 위 링크 또는 저장소의 Releases 영역에서 `vault-guard.apk`를 받습니다.
+2. 안드로이드 기기에서 내려받은 `.apk` 파일을 엽니다.
 3. 안내가 뜨면 해당 출처의 앱 설치를 허용하고 설정을 완료합니다.
 
-#### iOS PWA (v1.0.0) 및 사용 방법
+#### iOS PWA (v1.0.0) 및 상세 사용 방법
 1인 개발자이고 원래 소수만 사용하려고 만든 앱이다 보니 iOS용 앱 개발에는 한계가 있고, 안드로이드와 달라서 지식과 기술이 부족합니다. 다만 안드로이드 사용자가 주변에 많아서 요청에 맞춰 나름의 대체 방식을 찾았고, 이를 PWA 방식으로 구성했습니다. iOS PWA 버전은 **1.0.0**입니다.
 
-1. iPhone 또는 iPad의 Safari에서 iOS PWA 주소(`https://vault-guard-ios.onrender.com/`)를 엽니다.
-2. Safari 하단 또는 상단의 **공유** 버튼을 누르고 **홈 화면에 추가**를 선택해 앱처럼 설치합니다.
-3. 홈 화면에 생긴 **Vault Guard** 아이콘으로 실행한 뒤 **Wallets**에서 지갑을 선택하고, 복구 문구(시드문구)를 입력한 뒤 6자 이상의 비밀번호를 설정합니다.
-4. 저장된 항목은 **Seed Vault**에서 비밀번호로 확인하거나 잠글 수 있으며, **Backup**에서 백업 파일을 내보내거나 가져올 수 있습니다.
+1. **Safari로 접속:** 메신저나 다른 앱의 내장 브라우저가 아니라 iPhone 또는 iPad의 **Safari** 앱을 열어 `https://vault-guard-ios.onrender.com/` 주소로 이동합니다.
+2. **공유 버튼 누르기:** 화면 아래쪽 또는 상단에 있는 **공유** 버튼(네모 안에 위쪽 화살표 아이콘)을 누릅니다.
+3. **홈 화면에 추가 선택:** 올라온 공유 메뉴 목록을 아래로 내린 뒤 **홈 화면에 추가**를 선택합니다. (메뉴가 안 보이면 목록을 위로 밀어 올려 찾습니다.)
+4. **추가 완료:** 오른쪽 위의 **추가**를 누르면 홈 화면에 **Vault Guard** 아이콘이 생성됩니다.
+5. **지갑 등록 및 관리:** 홈 화면의 **Vault Guard** 아이콘을 실행해 **Wallets**에서 지갑을 고르고, 복구 문구(시드문구)를 입력한 뒤 6자 이상의 비밀번호를 설정합니다. 저장된 항목은 **Seed Vault**에서 비밀번호로 확인하거나 잠글 수 있으며, **Backup**에서 백업 파일을 내보내거나 가져올 수 있습니다.
 
 #### 보안 및 무결성 안내
 - 로컬 기기 저장: 개인키와 복구 구문은 외부 서버로 전송되지 않고 사용자 기기 내부에만 저장됩니다.
@@ -98,17 +100,18 @@ Vault Guard 是一款以本地密钥管理和便捷移动端访问为 核心的�
 - YouTube 官方频道： https://www.youtube.com/@VaultGuard-inc
 
 #### 安装说明（安卓）
-1. 通过上方链接或本仓库的 Releases 区域下载 vault-guard.apk。
-2. 在安卓设备上打开已下载的 .apk 文件。
+1. 通过上方链接或本仓库的 Releases 区域下载 `vault-guard.apk`。
+2. 在安卓设备上打开已下载的 `.apk` 文件。
 3. 如出现提示，请在设备设置中允许来自此来源的安装， 并完成初始设置。
 
-#### iOS PWA (v1.0.0) 与使用方法
+#### iOS PWA (v1.0.0) 与详细使用方法
 作为独立开发者，且这款应用最初只是为少数人构建的，开发原生 iOS 应用存在明显局限，加上与安卓不同，我在 iOS 方面的知识和经验有限。不过身边有很多安卓用户，根据大家的需求，我寻找了一种替代方案并采用 PWA 方式实现。iOS PWA 版本为 **1.0.0**。
 
-1. 在 iPhone 或 iPad 的 Safari 中打开 iOS PWA 地址（`https://vault-guard-ios.onrender.com/`）。
-2. 点击 Safari 的**分享**按钮，选择**添加到主屏幕**，像应用一样安装。
-3. 从主屏幕打开 **Vault Guard**，在 **Wallets** 中选择钱包，输入助记词并设置至少 6 位字符的密码。
-4. 可随时在 **Seed Vault** 中解锁查看或锁定已保存的条目，也可在 **Backup** 中导出或导入备份文件。
+1. **在 Safari 中打开：** 请在 iPhone 或 iPad 的 **Safari** 浏览器中打开 `https://vault-guard-ios.onrender.com/`，尽量不要在聊天软件内置浏览器中直接操作，以免找不到安装选项。
+2. **点击分享按钮：** 点击 Safari 底部或顶部的**分享**图标（带向上箭头的方框）。
+3. **选择添加到主屏幕：** 在分享菜单中向下滑动，找到并点击**添加到主屏幕**（繁体系统为**加入主畫面**）；若未直接看到，可向上滑动列表查找。
+4. **确认添加：** 点击右上角的**添加**（繁体系统为**新增**），主屏幕上就会生成 **Vault Guard** 图标。
+5. **注册与管理：** 从主屏幕打开 **Vault Guard**，在 **Wallets** 中选择钱包，输入助记词并设置至少 6 位字符的密码。可在 **Seed Vault** 中解锁查看或锁定已保存的条目，也可在 **Backup** 中导出或导入备份文件。
 
 #### 安全与完整性说明
 - 仅本地存储： 私钥和助记词保留在您的设备本地， 不会上传至外部服务器。
