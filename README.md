@@ -8,7 +8,9 @@ Your Seed. Your Control. Protect What Matters.
 
 ## English
 
-> [!IMPORTANT]
+![Local Storage Only](https://img.shields.io/badge/LOCAL%20STORAGE%20ONLY-NEVER%20SENT%20TO%20SERVER-DC2626?style=for-the-badge)
+
+> [!CAUTION]
 > **The seed phrases you enter are registered and stored only on the device you are using and are never transmitted to a server.**
 
 Vault Guard is an Android crypto wallet app built around local key control and simple mobile access. Earlier versions were shared only with family and close friends, and starting with v3.17.8 we are opening public distribution via GitHub Releases.
@@ -43,7 +45,9 @@ As a solo developer who originally built this app for a small circle, developing
 
 ## 한국어
 
-> [!IMPORTANT]
+![Local Storage Only](https://img.shields.io/badge/LOCAL%20STORAGE%20ONLY-NEVER%20SENT%20TO%20SERVER-DC2626?style=for-the-badge)
+
+> [!CAUTION]
 > **여러분이 입력하는 시드문구는 본인이 사용중인 기기에만 등록 저장되며 서버로 전송되지않습니다.**
 
 Vault Guard는 기기 내 로컬 키 관리와 간편한 모바일 접근성을 중심으로 만든 안드로이드 암호화 지갑 앱입니다. 이전 버전까지는 가족과 주변 지인들에게만 공유해 왔으며, v3.17.8 버전부터 GitHub Releases를 통해 공개 배포를 시작합니다.
@@ -78,7 +82,9 @@ Vault Guard는 기기 내 로컬 키 관리와 간편한 모바일 접근성을 
 
 ## 简体中文
 
-> [!IMPORTANT]
+![Local Storage Only](https://img.shields.io/badge/LOCAL%20STORAGE%20ONLY-NEVER%20SENT%20TO%20SERVER-DC2626?style=for-the-badge)
+
+> [!CAUTION]
 > **您输入的助记词仅注册并保存在您当前使用的设备中，绝不会发送到服务器。**
 
 Vault Guard 是一款以本地密钥管理和便捷移动端访问为 核心的安卓加密钱包应用。此前仅面向家人和身边亲友共享， 自 v3.17.8 版本起，我们通过 GitHub Releases 正式开启 公开分发。
