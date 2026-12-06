@@ -16,7 +16,7 @@ Your Seed. Your Control. Protect What Matters.
 Vault Guard is an Android crypto wallet app built around local key control and simple mobile access. Earlier versions were shared only with family and close friends, and starting with v3.17.8 we opened public distribution via GitHub Releases, continuing with **v3.17.9**.
 
 #### Download & Releases
-- Android APK (`v3.17.9`, `vault-guard.apk`): https://github.com/vaultguard-inc/vault-guard/releases/download/v3.17.9/vault-guard.apk
+- Android APK (`v3.17.9`, `vault-guard.apk`): https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk 
 - Release Page (`v3.17.9`): https://github.com/vaultguard-inc/vault-guard/releases/tag/v3.17.9
 - Android Release Tag: https://github.com/vaultguard-inc/vault-guard/releases/tag/Android
 - iOS Release Tag: https://github.com/vaultguard-inc/vault-guard/releases/tag/IOS
@@ -71,7 +71,7 @@ As a solo developer who originally built this app for a small circle, developing
 Vault Guard는 기기 내 로컬 키 관리와 간편한 모바일 접근성을 중심으로 만든 안드로이드 암호화 지갑 앱입니다. 이전 버전까지는 가족과 주변 지인들에게만 공유해 왔으며, v3.17.8 버전부터 GitHub Releases를 통해 공개 배포를 시작했고 현재 **v3.17.9**로 업데이트되었습니다.
 
 #### 다운로드 및 릴리스
-- 안드로이드 APK (`v3.17.9`, `vault-guard.apk`): https://github.com/vaultguard-inc/vault-guard/releases/download/v3.17.9/vault-guard.apk
+- 안드로이드 APK (`v3.17.9`, `vault-guard.apk`): https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk 
 - 릴리스 페이지 (`v3.17.9`): https://github.com/vaultguard-inc/vault-guard/releases/tag/v3.17.9
 - 안드로이드 릴리스 태그: https://github.com/vaultguard-inc/vault-guard/releases/tag/Android
 - iOS 릴리스 태그: https://github.com/vaultguard-inc/vault-guard/releases/tag/IOS
@@ -126,7 +126,7 @@ Vault Guard는 기기 내 로컬 키 관리와 간편한 모바일 접근성을 
 Vault Guard 是一款以本地密钥管理和便捷移动端访问为核心的安卓加密钱包应用。此前仅面向家人和身边亲友共享，自 v3.17.8 版本起通过 GitHub Releases 开启公开分发，现已更新至 **v3.17.9**。
 
 #### 下载与发布链接
-- 安卓 APK（`v3.17.9`，`vault-guard.apk`）： https://github.com/vaultguard-inc/vault-guard/releases/download/v3.17.9/vault-guard.apk
+- 安卓 APK（`v3.17.9`，`vault-guard.apk`）： https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk 
 - 发布页面（`v3.17.9`）： https://github.com/vaultguard-inc/vault-guard/releases/tag/v3.17.9
 - 安卓发布标签： https://github.com/vaultguard-inc/vault-guard/releases/tag/Android
 - iOS 发布标签： https://github.com/vaultguard-inc/vault-guard/releases/tag/IOS
@@ -181,7 +181,7 @@ Vault Guard 是一款以本地密钥管理和便捷移动端访问为核心的�
 Vault Guard 是一款以本機金鑰管理與便捷行動端存取為核心的 Android 加密錢包應用程式。先前僅向家人與身邊親友分享，自 v3.17.8 版本起透過 GitHub Releases 開啟公開發布，現已更新至 **v3.17.9**。
 
 #### 下載與發布連結
-- Android APK（`v3.17.9`，`vault-guard.apk`）： https://github.com/vaultguard-inc/vault-guard/releases/download/v3.17.9/vault-guard.apk
+- Android APK（`v3.17.9`，`vault-guard.apk`）： https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk 
 - 發布頁面（`v3.17.9`）： https://github.com/vaultguard-inc/vault-guard/releases/tag/v3.17.9
 - Android 發布標籤： https://github.com/vaultguard-inc/vault-guard/releases/tag/Android
 - iOS 發布標籤： https://github.com/vaultguard-inc/vault-guard/releases/tag/IOS
