@@ -1,7 +1,9 @@
-Vault Guard
-Your Seed. Your Control. Protect What Matters.
-English · 한국어 · 简体中文 · 繁體中文
-English
+# Vault Guard  
+**Your Seed. Your Control. Protect What Matters.**
+
+[English](#english) · [한국어](#한국어) · [简体中文](#简体中文) · [繁體中文](#繁體中文)
+
+## English
 
 > [!CAUTION]
 > The seed phrases you enter are registered and stored only on the device you are using and are never transmitted to a server.
