@@ -1,9 +1,9 @@
-# Vault Guard  
-**Your Seed. Your Control. Protect What Matters.**
+Vault Guard
+Your Seed. Your Control. Protect What Matters.
+[English](#lang-en) · [한국어](#lang-ko) · [简体中文](#lang-zh-cn) · [繁體中文](#lang-zh-tw)
 
-[English](#english) · [한국어](#한국어) · [简体中文](#简体中文) · [繁體中文](#繁體中文)
-
-## English
+<a id="lang-en"></a>
+English
 
 > [!CAUTION]
 > The seed phrases you enter are registered and stored only on the device you are using and are never transmitted to a server.
@@ -34,6 +34,8 @@ Security & Integrity
 - Location Permission Notice: If a location permission prompt appears, it is only to see which region/jurisdiction users of the app are in—location data is never collected, stored, or shared/leaked externally.
 - Play Protect & Integrity: Verified clean with Google Play Protect checks for this release; always download from official links to keep file integrity intact.
 - As-Is Release: Provided as-is without warranties of any kind.
+
+<a id="lang-ko"></a>
 한국어
 
 > [!CAUTION]
@@ -65,6 +67,8 @@ iOS PWA (v1.0.0) 및 상세 사용 방법
 - 위치 권한 안내: 위치 권한이 뜨는 것은 배포한 앱에 사용자들이 어느 권역(지역)에 있는지 가늠해 보기 위함일 뿐이며, 위치를 수집하거나 외부에 제공·유출하지 않습니다.
 - Google Play Protect 및 무결성: 이번 릴리스 기준 Google Play Protect 검사를 통과한 파일이며, 파일 무결성을 위해 반드시 공식 링크로 받아 주세요.
 - 현 상태 제공(As-Is): 별도 보증 없이 현재 제공되는 상태 그대로 배포됩니다.
+
+<a id="lang-zh-cn"></a>
 简体中文
 
 > [!CAUTION]
@@ -96,6 +100,8 @@ iOS PWA (v1.0.0) 与使用指南
 - 位置权限说明： 弹出位置权限提示只是为了了解所发布应用的用户大致分布在哪些地区/区域，不会收集位置数据，也不会向外部提供或泄露。
 - Play Protect 与完整性： 当前版本已通过 Google Play Protect 检测；为确保文件完整性，请务必通过官方链接下载。
 - 按现状提供（As-Is）： 本软件按当前提供状态发布，不附带任何形式的明示或默示担保。
+
+<a id="lang-zh-tw"></a>
 繁體中文
 
 > [!CAUTION]
