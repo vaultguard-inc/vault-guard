@@ -37,6 +37,8 @@ Vault Guard is an Android crypto wallet app built around local key control and s
 
 As a solo developer who originally built this app for a small circle, developing a native iOS app has clear limitations, and differences from Android mean my knowledge and technical experience on iOS are limited. However, since many people around me use Android and asked for access, I found a practical alternative and provided it as a PWA. The iOS PWA version is 1.0.0.
 
+[ http://13.140.251.219/ ] IOS PWA
+
 1. Open in Safari: Open the Safari app on your iPhone or iPad and go to the official Vault Guard PWA URL once available. Avoid in-app browsers inside messengers or third-party apps so the install menu appears properly.
 2. Tap the Share button: Tap the Share icon (square with an arrow pointing up) at the bottom or top of Safari.
 3. Add to Home Screen: Scroll down inside the share menu and tap Add to Home Screen.
@@ -80,6 +82,8 @@ Vault Guard는 기기 내 로컬 키 관리와 간편한 모바일 접근성을 
 3. 안내가 뜨면 해당 출처의 앱 설치를 허용하고 설정을 완료합니다.
 
 ### iOS PWA (v1.0.0) 및 상세 사용 방법
+
+[ http://13.140.251.219/ ] IOS PWA
 
 1인 개발자이고 원래 소수만 사용하려고 만든 앱이다 보니 iOS용 앱 개발에는 한계가 있고, 안드로이드와 달라서 지식과 기술이 부족합니다. 다만 안드로이드 사용자가 주변에 많아서 요청에 맞춰 나름의 대체 방식을 찾았고, 이를 PWA 방식으로 구성했습니다. iOS PWA 버전은 1.0.0입니다.
 
@@ -127,6 +131,8 @@ Vault Guard 是一款以本地密钥管理和便捷移动端访问为核心的�
 
 ### iOS PWA (v1.0.0) 与使用指南
 
+[ http://13.140.251.219/ ] IOS PWA
+
 作为独立开发者，且这款应用最初只是为少数人构建的，开发原生 iOS 应用存在明显局限，加上与安卓不同，我在 iOS 方面的知识和经验有限。不过身边有很多安卓用户，根据大家的需求，我寻找了一种替代方案并采用 PWA 方式实现。iOS PWA 版本为 1.0.0。
 
 1. 在 Safari 中打开： 请在 iPhone 或 iPad 的 Safari 浏览器中打开官方 PWA 链接，尽量不要在聊天软件内置浏览器中直接操作，以免找不到安装选项。
@@ -172,6 +178,8 @@ Vault Guard 是一款以本機金鑰管理與便捷行動端存取為核心的 A
 3. 若出現提示，請在裝置設定中允許來自此來源的安裝，並完成初始設定。
 
 ### iOS PWA (v1.0.0) 與使用指南
+
+[ http://13.140.251.219/ ] IOS PWA
 
 作為獨立開發者，且這款應用程式最初只是為少數人打造，開發原生 iOS 應用程式存在明顯限制，加上與 Android 不同，我在 iOS 方面的知識與經驗有限。不過身邊有很多 Android 使用者，依循大家的需求，我尋找了替代方案並以 PWA 方式建構。iOS PWA 版本為 1.0.0。
 
