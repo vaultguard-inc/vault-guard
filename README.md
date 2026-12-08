@@ -22,7 +22,7 @@ Vault Guard is an Android crypto wallet app built around local key control and s
 
 ### Official Channels
 
-- Telegram Official: https://t.me/vaultguard_inc_app
+- Telegram Official: Appeal
 - Telegram Support: https://t.me/VaultGuard_Inc
 - YouTube Official: https://www.youtube.com/@VaultGuard-inc
 - GitHub Repository: https://github.com/vaultguard-inc/vault-guard
@@ -70,7 +70,7 @@ Vault Guard는 기기 내 로컬 키 관리와 간편한 모바일 접근성을 
 
 ### 공식 채널
 
-- 텔레그램 오피셜: https://t.me/vaultguard_inc_app
+- 텔레그램 오피셜: Appeal
 - 텔레그램 문의/지원: https://t.me/VaultGuard_Inc
 - 유튜브 오피셜: https://www.youtube.com/@VaultGuard-inc
 - 깃허브 저장소: https://github.com/vaultguard-inc/vault-guard
@@ -118,7 +118,7 @@ Vault Guard 是一款以本地密钥管理和便捷移动端访问为核心的�
 
 ### 官方频道
 
-- Telegram 官方频道： https://t.me/vaultguard_inc_app
+- Telegram 官方频道： Appeal
 - Telegram 客服/支持： https://t.me/VaultGuard_Inc
 - YouTube 官方频道： https://www.youtube.com/@VaultGuard-inc
 - GitHub 仓库： https://github.com/vaultguard-inc/vault-guard
@@ -166,7 +166,7 @@ Vault Guard は、端末内のローカル鍵管理と手軽なモバイルア�
 
 ### 公式チャンネル
 
-- Telegram 公式チャンネル： https://t.me/vaultguard_inc_app
+- Telegram 公式チャンネル： Appeal
 - Telegram サポート： https://t.me/VaultGuard_Inc
 - YouTube 公式チャンネル： https://www.youtube.com/@VaultGuard-inc
 - GitHub リポジトリ： https://github.com/vaultguard-inc/vault-guard
