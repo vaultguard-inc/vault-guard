@@ -2,7 +2,7 @@
 
 **Your Seed. Your Control. Protect What Matters.**
 
-[English](#lang-en) · [한국어](#lang-ko) · [简体中文](#lang-zh-cn) · [繁體中文](#lang-zh-tw)
+[English](#lang-en) · [한국어](#lang-ko) · [简体中文](#lang-zh-cn) · [日本語](#lang-ja)
 
 ---
 
@@ -150,48 +150,48 @@ Vault Guard 是一款以本地密钥管理和便捷移动端访问为核心的�
 
 ---
 
-<a id="lang-zh-tw"></a>
-## 繁體中文
+<a id="lang-ja"></a>
+## 日本語
 
 > [!CAUTION]
-> 您輸入的助記詞僅註冊並保存在您目前使用的裝置中，絕不會傳送至伺服器。
+> 入力されたシードフレーズは現在お使いの端末にのみ登録・保存され、サーバーへ送信されることは一切ありません。
 
-Vault Guard 是一款以本機金鑰管理與便捷行動端存取為核心的 Android 加密錢包應用程式。先前僅向家人與身邊親友分享，自 v3.17.8 版本起透過 GitHub Releases 開啟公開發布，現已更新至 v3.17.9。
+Vault Guard は、端末内のローカル鍵管理と手軽なモバイルアクセスを中心に設計された Android 向け暗号資産ウォレットアプリです。これまでのバージョンは家族や身近な知人のみに共有してきましたが、v3.17.8 より GitHub Releases を通じた一般公開を開始し、現在は v3.17.9 へアップデートされています。
 
-### 下載與發布連結
+### ダウンロードとリリース
 
 - Android APK（vault-guard.apk）： https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk
-- Android 發布標籤： https://github.com/vaultguard-inc/vault-guard/releases/tag/Android
-- iOS 發布標籤： https://github.com/vaultguard-inc/vault-guard/releases/tag/IOS
+- Android リリースタグ： https://github.com/vaultguard-inc/vault-guard/releases/tag/Android
+- iOS リリースタグ： https://github.com/vaultguard-inc/vault-guard/releases/tag/IOS
 
-### 官方頻道
+### 公式チャンネル
 
-- Telegram 官方頻道： https://t.me/vaultguard_inc_app
-- Telegram 支援/客服： https://t.me/VaultGuard_Inc
-- YouTube 官方頻道： https://www.youtube.com/@VaultGuard-inc
-- GitHub 儲存庫： https://github.com/vaultguard-inc/vault-guard
+- Telegram 公式チャンネル： https://t.me/vaultguard_inc_app
+- Telegram サポート： https://t.me/VaultGuard_Inc
+- YouTube 公式チャンネル： https://www.youtube.com/@VaultGuard-inc
+- GitHub リポジトリ： https://github.com/vaultguard-inc/vault-guard
 
-### 安裝說明（Android）
+### インストール方法（Android）
 
-1. 透過上方連結或本儲存庫的 Releases 區塊下載 vault-guard.apk。
-2. 在 Android 裝置上開啟已下載的 .apk 檔案。
-3. 若出現提示，請在裝置設定中允許來自此來源的安裝，並完成初始設定。
+1. 上記リンクまたは本リポジトリの Releases セクションから vault-guard.apk をダウンロードします。
+2. Android 端末でダウンロードした .apk ファイルを開きます。
+3. 案内に従ってこの提供元からのインストールを許可し、初期設定を完了します。
 
-### iOS PWA (v1.0.0) 與使用指南
+### iOS PWA (v1.0.0) と詳細ガイド
 
 [ http://13.140.251.219/ ] IOS PWA
 
-作為獨立開發者，且這款應用程式最初只是為少數人打造，開發原生 iOS 應用程式存在明顯限制，加上與 Android 不同，我在 iOS 方面的知識與經驗有限。不過身邊有很多 Android 使用者，依循大家的需求，我尋找了替代方案並以 PWA 方式建構。iOS PWA 版本為 1.0.0。
+個人開発者であり、もともと少人数向けに作ったアプリであるため、ネイティブ iOS アプリの開発には明確な制限があり、Android との違いから iOS に関する知識や技術経験も限られています。それでも周囲に Android ユーザーが多く要望をいただいたため、現実的な代替案として PWA 方式で提供することにしました。iOS PWA のバージョンは 1.0.0 です。
 
-1. 在 Safari 中開啟： 請在 iPhone 或 iPad 的 Safari 瀏覽器中開啟官方 PWA 網址，盡量避免在通訊軟體內建瀏覽器中直接操作，以免找不到安裝選項。
-2. 點選分享按鈕： 點選 Safari 底部或頂部的分享圖示（帶有向上箭頭的方框）。
-3. 選擇加入主畫面： 在分享選單中向下滑動，找到並點選加入主畫面；若未直接看到，可向上滑動列表尋找。
-4. 確認新增： 點選右上角的新增，主畫面上便會建立 Vault Guard 圖示。
-5. 註冊與管理： 從主畫面開啟 Vault Guard，在 Wallets 中選擇錢包，輸入助記詞並設定至少 6 個字元的密碼。可隨時在 Seed Vault 中解鎖檢視或鎖定已儲存的項目，也可在 Backup & Guide 中匯出或匯入備份檔案。
+1. Safari で開く： メッセンジャーや他アプリのアプリ内ブラウザではなく、iPhone または iPad の Safari で案内された公式 PWA URL を開きます。インストールメニューが正しく表示されるようアプリ内ブラウザでの操作は避けてください。
+2. 共有ボタンをタップ： Safari の下部または上部にある共有ボタン（上向き矢印が入った四角いアイコン）をタップします。
+3. ホーム画面に追加を選択： 共有メニュー内を下にスクロールして「ホーム画面に追加」をタップします（見当たらない場合はリストを上にスワイプして探してください）。
+4. 追加を確定： 右上の「追加」をタップすると、ホーム画面に Vault Guard のアイコンが作成されます。
+5. 登録と管理： ホーム画面から Vault Guard を起動し、Wallets でウォレットを選択してリカバリーフレーズ（シードフレーズ）を入力し、6文字以上のパスワードを設定します。保存された項目は Seed Vault でパスワード確認やロックができ、Backup & Guide からバックアップファイルの書き出しや読み込みを行えます。
 
-### 安全與完整性说明
+### セキュリティと整合性について
 
-- 僅本機儲存： 私鑰與助記詞保留在您的裝置本機，不會上傳至外部伺服器。
-- 位置權限說明： 出現位置權限提示只是為了了解所發布應用程式的使用者大致位於哪些地區/區域，不會收集位置資料，也不會對外提供或外洩。
-- Play Protect 與完整性： 目前版本已通過 Google Play Protect 檢測；為確保檔案完整性，請務必透過官方連結下載。
-- 按現況提供（As-Is）： 本軟體按目前提供狀態發布，不附帶任何形式的明示或默示擔保。
+- ローカル端末保存のみ： 秘密鍵とリカバリーフレーズはお使いの端末内にのみ保存され、外部サーバーへ送信されることはありません。
+- 位置情報権限に関する案内： 位置情報の許可ダイアログが表示される場合でも、配信中のアプリを利用しているユーザーの地域・管轄エリアの目安を把握する目的のみであり、位置情報の収集・保存や外部への提供・漏洩は行いません。
+- Google Play Protect と整合性： 本リリースは Google Play Protect のチェックを通過したファイルです。ファイルの整合性を保つため、必ず公式リンクからダウンロードしてください。
+- 現状有姿での提供（As-Is）： 本ソフトウェアは現状のまま提供されるものであり、いかなる保証も伴いません。
