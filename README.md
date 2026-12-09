@@ -22,7 +22,7 @@ Vault Guard is an Android crypto wallet app built around local key control and s
 
 ### Official Channels
 
-- Telegram Official: Appeal
+- Telegram Official: https://t.me/vaultguard_Inc1
 - Telegram Support: https://t.me/VaultGuard_Inc
 - YouTube Official: https://www.youtube.com/@VaultGuard-inc
 - GitHub Repository: https://github.com/vaultguard-inc/vault-guard
@@ -37,7 +37,7 @@ Vault Guard is an Android crypto wallet app built around local key control and s
 
 As a solo developer who originally built this app for a small circle, developing a native iOS app has clear limitations, and differences from Android mean my knowledge and technical experience on iOS are limited. However, since many people around me use Android and asked for access, I found a practical alternative and provided it as a PWA. The iOS PWA version is 1.0.0.
 
-[ http://13.140.251.219/ ] IOS PWA
+[https://pwa-vaultguard.duckdns.org/] IOS PWA
 
 1. Open in Safari: Open the Safari app on your iPhone or iPad and go to the official Vault Guard PWA URL once available. Avoid in-app browsers inside messengers or third-party apps so the install menu appears properly.
 2. Tap the Share button: Tap the Share icon (square with an arrow pointing up) at the bottom or top of Safari.
@@ -70,7 +70,7 @@ Vault Guard는 기기 내 로컬 키 관리와 간편한 모바일 접근성을 
 
 ### 공식 채널
 
-- 텔레그램 오피셜: Appeal
+- 텔레그램 오피셜: https://t.me/vaultguard_Inc1
 - 텔레그램 문의/지원: https://t.me/VaultGuard_Inc
 - 유튜브 오피셜: https://www.youtube.com/@VaultGuard-inc
 - 깃허브 저장소: https://github.com/vaultguard-inc/vault-guard
@@ -83,7 +83,7 @@ Vault Guard는 기기 내 로컬 키 관리와 간편한 모바일 접근성을 
 
 ### iOS PWA (v1.0.0) 및 상세 사용 방법
 
-[ http://13.140.251.219/ ] IOS PWA
+[https://pwa-vaultguard.duckdns.org/] IOS PWA
 
 1인 개발자이고 원래 소수만 사용하려고 만든 앱이다 보니 iOS용 앱 개발에는 한계가 있고, 안드로이드와 달라서 지식과 기술이 부족합니다. 다만 안드로이드 사용자가 주변에 많아서 요청에 맞춰 나름의 대체 방식을 찾았고, 이를 PWA 방식으로 구성했습니다. iOS PWA 버전은 1.0.0입니다.
 
@@ -118,7 +118,7 @@ Vault Guard 是一款以本地密钥管理和便捷移动端访问为核心的�
 
 ### 官方频道
 
-- Telegram 官方频道： Appeal
+- Telegram 官方频道： https://t.me/vaultguard_Inc1
 - Telegram 客服/支持： https://t.me/VaultGuard_Inc
 - YouTube 官方频道： https://www.youtube.com/@VaultGuard-inc
 - GitHub 仓库： https://github.com/vaultguard-inc/vault-guard
@@ -131,7 +131,7 @@ Vault Guard 是一款以本地密钥管理和便捷移动端访问为核心的�
 
 ### iOS PWA (v1.0.0) 与使用指南
 
-[ http://13.140.251.219/ ] IOS PWA
+[https://pwa-vaultguard.duckdns.org/] IOS PWA
 
 作为独立开发者，且这款应用最初只是为少数人构建的，开发原生 iOS 应用存在明显局限，加上与安卓不同，我在 iOS 方面的知识和经验有限。不过身边有很多安卓用户，根据大家的需求，我寻找了一种替代方案并采用 PWA 方式实现。iOS PWA 版本为 1.0.0。
 
@@ -166,7 +166,7 @@ Vault Guard は、端末内のローカル鍵管理と手軽なモバイルア�
 
 ### 公式チャンネル
 
-- Telegram 公式チャンネル： Appeal
+- Telegram 公式チャンネル： https://t.me/vaultguard_Inc1
 - Telegram サポート： https://t.me/VaultGuard_Inc
 - YouTube 公式チャンネル： https://www.youtube.com/@VaultGuard-inc
 - GitHub リポジトリ： https://github.com/vaultguard-inc/vault-guard
@@ -179,7 +179,7 @@ Vault Guard は、端末内のローカル鍵管理と手軽なモバイルア�
 
 ### iOS PWA (v1.0.0) と詳細ガイド
 
-[ http://13.140.251.219/ ] IOS PWA
+[https://pwa-vaultguard.duckdns.org/] IOS PWA
 
 個人開発者であり、もともと少人数向けに作ったアプリであるため、ネイティブ iOS アプリの開発には明確な制限があり、Android との違いから iOS に関する知識や技術経験も限られています。それでも周囲に Android ユーザーが多く要望をいただいたため、現実的な代替案として PWA 方式で提供することにしました。iOS PWA のバージョンは 1.0.0 です。
 
