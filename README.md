@@ -34,15 +34,16 @@
 
 ### About Vault Guard
 
-**Vault Guard** is a mobile cryptocurrency wallet application designed around local data protection, user-controlled recovery phrases, and device-side encryption.
+**Vault Guard** is not a cryptocurrency wallet app—it is a **Seed Vault** designed to encrypt and manage recovery phrases locally on the user's device.
 
-The application was initially developed for personal use and a small circle of users. Public distribution through GitHub Releases began with version **v3.17.8**.
+It does not connect to wallets or broadcast transactions. Instead, it provides preset formats for major wallet ecosystems, and users can enter a 12-word or 24-word phrase into the matching slot and encrypt it even if they do not actively use that wallet.
 
-Vault Guard is provided free of charge.
+- **12-word presets:** MetaMask, Trust Wallet, Ledger, Phantom, TokenPocket
+- **24-word preset:** D'CENT
+
+Vault Guard is free and was originally built by a solo developer with no investors and no initial plan for public distribution. Because of that history, the iOS PWA uses a dynamic DNS domain (`duckdns.org`) rather than a commercial enterprise domain.
 
 ### Security Architecture
-
-Vault Guard uses cryptographic mechanisms designed to protect sensitive wallet recovery information on the user's device.
 
 | Technology | Purpose |
 |---|---|
@@ -53,19 +54,11 @@ Vault Guard uses cryptographic mechanisms designed to protect sensitive wallet r
 | IV / Nonce | Provides unique encryption parameters |
 | GCM Authentication Tag | Detects unauthorized data modification |
 
-#### Local Encryption & Decryption
+#### Local Encryption & Privacy
 
-- Mnemonic phrases are encrypted and decrypted locally on the user's device.
-- Plaintext mnemonic phrases are never transmitted to our servers.
-- Encrypted mnemonic data is also never transmitted to our servers.
-- Sensitive mnemonic information remains under the user's local control.
-
-#### Data Privacy
-
-- Vault Guard does not collect GPS coordinates or users' actual location information.
-- The server may classify installation types, such as Android APK or PWA, for installation statistics.
-- Web installations may be recorded as `Unknown`.
-- Installation-type classification is separate from mnemonic processing and does not involve transmitting mnemonic data.
+- Mnemonic phrases are encrypted and decrypted strictly on the user's device.
+- Neither plaintext nor encrypted mnemonic phrases are transmitted to our servers.
+- The app requests no permissions upon installation and does not collect or store any user data.
 
 ### Downloads
 
@@ -81,43 +74,30 @@ Vault Guard uses cryptographic mechanisms designed to protect sensitive wallet r
   </a>
 </p>
 
-**Android APK:** [Download vault-guard.apk](https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk)
-
-**iOS PWA:** [Open Vault Guard PWA](https://pwa-vaultguard.duckdns.org/)
+- **Android APK:** [vault-guard.apk](https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk)
+- **iOS PWA:** [Vault Guard PWA](https://pwa-vaultguard.duckdns.org/)
 
 ### Installation
 
 **Android**
 
-1. Download the APK from the official link above.
-2. Open the downloaded APK on your Android device.
-3. Allow installation from the selected source if prompted.
-4. Complete the initial setup.
+1. Download `vault-guard.apk` from the official link above.
+2. Open the APK on your Android device and allow installation from that source if prompted.
+3. Complete the initial setup.
 
 **iOS (PWA)**
 
-Vault Guard is available on iOS through a Progressive Web App (PWA).
-
-1. Open the official [Vault Guard PWA](https://pwa-vaultguard.duckdns.org/) using Safari.
-2. Tap the Share button.
+1. Open [Vault Guard PWA](https://pwa-vaultguard.duckdns.org/) in Safari.
+2. Tap the **Share** button.
 3. Select **Add to Home Screen**.
-4. Confirm by tapping **Add**.
-5. Launch Vault Guard from your Home Screen.
+4. Confirm by tapping **Add** in the top-right corner, then launch from your Home Screen.
 
-### Wallet Management
-
-Vault Guard includes the following features:
-
-- **Wallets** — Register and manage wallet recovery information.
-- **Seed Vault** — Securely access and manage saved recovery information.
-- **Backup & Guide** — Export and import backup files and access usage guidance.
-
-### Security Notice
+### Security Notice & Disclaimer
 
 - Never share your recovery phrase or password with anyone.
 - Keep your device and backup files protected.
-- Download Vault Guard only through official distribution links.
-- The application is provided on an as-is basis, without warranties of any kind.
+- Download only from official links.
+- Provided **as-is**, without warranties of any kind.
 
 ### Official Links
 
@@ -146,17 +126,16 @@ Vault Guard includes the following features:
 
 ### Vault Guard 소개
 
-**Vault Guard**는 사용자 중심의 지갑 관리와 기기 내부 데이터 보호를 목적으로 개발된 모바일 암호화폐 지갑 애플리케이션입니다.
+**Vault Guard**는 코인 지갑 앱이 아니라 시드 구문을 기기 로컬에서 암호화해 보관하는 **Seed Vault**입니다.
 
-복구 문구의 로컬 암호화 및 사용자 주도형 데이터 관리를 핵심 설계 원칙으로 삼고 있습니다.
+지갑 연결이나 트랜잭션 전송 기능을 제공하지 않으며, 주요 지갑 규격별 입력 슬롯을 제공할 뿐입니다. 사용 중인 지갑이 없어도 12단어 또는 24단어 구문을 맞는 칸에 넣고 암호화할 수 있습니다.
 
-초기에는 개인적인 사용과 소수의 지인들을 위해 개발되었으며, **v3.17.8부터 GitHub Releases를 통한 공개 배포**를 시작했습니다.
+- **12단어 지원:** MetaMask, Trust Wallet, Ledger, Phantom, TokenPocket
+- **24단어 지원:** D'CENT
 
-Vault Guard는 무료로 제공됩니다.
+본 프로젝트는 무료로 제공되며, 투자자 없는 **1인 개발**로 시작했고 처음부터 외부 배포를 염두에 두지 않았습니다. 이 때문에 iOS PWA 역시 상용 도메인 대신 `duckdns.org` 도메인을 사용합니다.
 
 ### 보안 아키텍처
-
-Vault Guard는 사용자의 민감한 지갑 복구 정보를 보호하기 위해 다음과 같은 암호화 기술을 사용합니다.
 
 | 기술 | 용도 |
 |---|---|
@@ -165,25 +144,15 @@ Vault Guard는 사용자의 민감한 지갑 복구 정보를 보호하기 위�
 | 250,000회 반복 | 키 파생 연산 강도 |
 | Salt | 비밀번호 기반 키 파생 보안 강화 |
 | IV / Nonce | 암호화 과정에 사용되는 고유 파라미터 |
-| GCM Authentication Tag | 데이터의 무단 변조 여부 검증 |
+| GCM Authentication Tag | 데이터 무단 변조 여부 검증 |
 
-#### 로컬 암호화 및 복호화
+#### 로컬 암호화 및 개인정보
 
-Vault Guard의 핵심 보안 원칙은 민감한 복구 정보를 사용자 기기 내부에서 처리하는 것입니다.
+- 니모닉 암호화·복호화는 사용자 기기 내부에서만 처리됩니다.
+- 평문 및 암호화된 니모닉 데이터는 서버로 전송되지 않습니다.
+- 앱 설치 시 어떠한 권한도 요청하지 않으며, 데이터를 수집/저장하지 않습니다.
 
-- 니모닉 평문은 사용자 기기 내부에서 암호화 및 복호화됩니다.
-- 니모닉 평문은 서버로 전송되지 않습니다.
-- 암호화된 니모닉 데이터 역시 서버로 전송되지 않습니다.
-- 민감한 니모닉 정보는 사용자의 로컬 기기 내에서 관리됩니다.
-
-#### 개인정보 및 서버 데이터 처리
-
-- Vault Guard는 GPS 좌표나 사용자의 실제 위치정보를 수집하지 않습니다.
-- 서버에서는 설치 통계 및 구분을 위해 Android APK 또는 PWA 등의 설치 유형을 분류할 수 있습니다.
-- 웹 설치 방식은 서버 로그에 `Unknown`으로 기록될 수 있습니다.
-- 설치 유형 분류는 니모닉 데이터 처리와 별개이며, 니모닉 데이터 전송을 의미하지 않습니다.
-
-### 다운로드 및 릴리스
+### 다운로드
 
 <p>
   <a href="https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk">
@@ -198,42 +167,29 @@ Vault Guard의 핵심 보안 원칙은 민감한 복구 정보를 사용자 기�
 </p>
 
 - **Android APK:** [vault-guard.apk 다운로드](https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk)
-- **Android 릴리스:** [Android Releases](https://github.com/vaultguard-inc/vault-guard/releases/tag/Android)
-- **iOS 릴리스:** [iOS Releases](https://github.com/vaultguard-inc/vault-guard/releases/tag/IOS)
 - **iOS PWA:** [Vault Guard 웹 앱 실행](https://pwa-vaultguard.duckdns.org/)
 
 ### 설치 방법
 
 **Android**
 
-1. 위 공식 다운로드 링크에서 APK 파일을 내려받습니다.
-2. Android 기기에서 다운로드한 APK 파일을 실행합니다.
-3. 설치 안내가 표시되면 해당 출처의 앱 설치를 허용합니다.
-4. 초기 설정을 완료합니다.
+1. 위 공식 링크에서 `vault-guard.apk`를 내려받습니다.
+2. APK를 실행하고 안내에 따라 해당 출처의 설치를 허용합니다.
+3. 초기 설정을 완료합니다.
 
 **iOS (PWA)**
 
-Vault Guard는 iOS 환경에서 Progressive Web App(PWA) 방식으로 제공됩니다.
+1. Safari에서 [Vault Guard PWA](https://pwa-vaultguard.duckdns.org/)를 엽니다.
+2. **공유** 버튼을 누릅니다.
+3. **홈 화면에 추가**를 선택합니다.
+4. 오른쪽 상단의 **추가**를 눌러 설치를 완료한 뒤 홈 화면 아이콘으로 실행합니다.
 
-1. iPhone 또는 iPad에서 Safari를 실행합니다.
-2. [Vault Guard 공식 PWA](https://pwa-vaultguard.duckdns.org/)에 접속합니다.
-3. Safari의 공유 버튼을 누릅니다.
-4. **홈 화면에 추가**를 선택합니다.
-5. 오른쪽 상단의 추가를 눌러 설치를 완료합니다.
-6. 홈 화면에 생성된 Vault Guard 아이콘으로 앱을 실행합니다.
+### 보안 유의사항 및 고지
 
-### 주요 기능
-
-- **Wallets** — 지갑 복구 정보 등록 및 관리
-- **Seed Vault** — 저장된 복구 정보의 안전한 확인 및 관리
-- **Backup & Guide** — 백업 파일 내보내기 및 가져오기, 사용 가이드 제공
-
-### 보안 유의사항
-
-- 니모닉 및 비밀번호를 타인과 공유하지 마세요.
-- 기기와 백업 파일을 안전하게 관리하세요.
-- 반드시 공식 배포 경로에서 애플리케이션을 내려받으세요.
-- 본 애플리케이션은 별도의 명시적 또는 묵시적 보증 없이 현재 상태 그대로 제공됩니다.
+- 니모닉과 비밀번호를 타인과 공유하지 마세요.
+- 기기와 백업 파일을 안전하게 보관하세요.
+- 공식 배포 경로만 이용하세요.
+- 별도의 명시적·묵시적 보증 없이 현재 상태 그대로 제공됩니다.
 
 ### 공식 채널
 
@@ -262,15 +218,16 @@ Vault Guard는 iOS 환경에서 Progressive Web App(PWA) 방식으로 제공됩�
 
 ### 关于 Vault Guard
 
-**Vault Guard** 是一款以本地数据保护、用户自主掌控助记词以及设备端加密为核心设计理念的移动端加密货币钱包应用。
+**Vault Guard** 不是加密货币钱包应用，而是用于在设备本地加密保存助记词的 **Seed Vault**。
 
-本应用最初为个人使用及少数用户开发，并从 **v3.17.8** 开始通过 GitHub Releases 公开发布。
+它不连接钱包，也不广播交易，仅提供主流钱包对应的输入格式。即使没有使用对应钱包，也可以将 12 词或 24 词填入相应栏位进行加密。
 
-Vault Guard 免费提供。
+- **12 词支持：** MetaMask、Trust Wallet、Ledger、Phantom、TokenPocket
+- **24 词支持：** D'CENT
+
+本项目免费提供，最初由**个人开发**、无投资方，且起初并无对外分发计划。因此 iOS PWA 使用的是 `duckdns.org` 域名，而非商业域名。
 
 ### 安全架构
-
-Vault Guard 使用以下密码学技术保护用户设备中的敏感钱包恢复信息。
 
 | 技术 | 用途 |
 |---|---|
@@ -281,25 +238,17 @@ Vault Guard 使用以下密码学技术保护用户设备中的敏感钱包恢�
 | IV / Nonce | 加密过程中使用的唯一参数 |
 | GCM Authentication Tag | 检测数据是否遭到未经授权的篡改 |
 
-#### 本地加密与解密
+#### 本地加密与隐私
 
-- 助记词在用户设备本地进行加密和解密。
-- 明文助记词不会发送到服务器。
-- 加密后的助记词数据同样不会发送到服务器。
-- 敏感助记词信息由用户在本地设备上自行管理。
+- 助记词仅在用户设备本地加密和解密。
+- 明文与加密后的助记词均不会发送到服务器。
+- 安装应用时不请求任何权限，也不会收集或存储任何数据。
 
-#### 隐私与服务器数据处理
-
-- Vault Guard 不收集 GPS 坐标或用户的实际位置信息。
-- 服务器可以根据安装统计需要区分 Android APK、PWA 等安装类型。
-- Web 安装方式可能在服务器日志中记录为 `Unknown`。
-- 安装类型分类与助记词数据处理相互独立，不代表助记词数据被上传。
-
-### 下载与发布版本
+### 下载
 
 <p>
   <a href="https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk">
-    <img src="https://img.shields.io/badge/Android-APK%20下载-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android APK 下载">
+    <img src="https://img.shields.io/badge/Android-APK%20Download-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android APK 下载">
   </a>
   <a href="https://github.com/vaultguard-inc/vault-guard/releases/tag/Android">
     <img src="https://img.shields.io/badge/Android-Releases-3DDC84?style=for-the-badge&logo=github&logoColor=white" alt="Android 发布版本">
@@ -310,42 +259,29 @@ Vault Guard 使用以下密码学技术保护用户设备中的敏感钱包恢�
 </p>
 
 - **Android APK：** [下载 vault-guard.apk](https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk)
-- **Android 发布版本：** [Android Releases](https://github.com/vaultguard-inc/vault-guard/releases/tag/Android)
-- **iOS 发布版本：** [iOS Releases](https://github.com/vaultguard-inc/vault-guard/releases/tag/IOS)
-- **iOS PWA：** [打开 Vault Guard](https://pwa-vaultguard.duckdns.org/)
+- **iOS PWA：** [打开 Vault Guard PWA](https://pwa-vaultguard.duckdns.org/)
 
 ### 安装指南
 
 **Android**
 
-1. 通过上方官方链接下载 APK 文件。
-2. 在 Android 设备上打开下载的 APK 文件。
-3. 如出现提示，请允许安装来自该来源的应用。
-4. 完成初始设置。
+1. 通过上方官方链接下载 `vault-guard.apk`。
+2. 打开 APK，如提示则允许安装来自该来源的应用。
+3. 完成初始设置。
 
 **iOS（PWA）**
 
-Vault Guard 通过 Progressive Web App（PWA）方式为 iOS 用户提供服务。
+1. 在 Safari 中打开 [Vault Guard PWA](https://pwa-vaultguard.duckdns.org/)。
+2. 点击**分享**按钮。
+3. 选择**添加到主屏幕**。
+4. 点击右上角**添加**完成安装，随后从主屏幕启动。
 
-1. 在 iPhone 或 iPad 上打开 Safari。
-2. 访问 [Vault Guard 官方 PWA](https://pwa-vaultguard.duckdns.org/)。
-3. 点击 Safari 的分享按钮。
-4. 选择**添加到主屏幕**。
-5. 点击右上角的添加，完成安装。
-6. 从主屏幕启动 Vault Guard。
+### 安全提示与免责声明
 
-### 主要功能
-
-- **Wallets** — 注册和管理钱包恢复信息。
-- **Seed Vault** — 安全查看和管理已保存的恢复信息。
-- **Backup & Guide** — 导出、导入备份文件并查看使用指南。
-
-### 安全提示
-
-- 请勿向任何人透露您的助记词或密码。
-- 请妥善保护您的设备和备份文件。
-- 请仅通过官方发布渠道下载应用。
-- 本应用按现状提供，不附带任何明示或默示担保。
+- 请勿向任何人泄露助记词或密码。
+- 请妥善保管设备与备份文件。
+- 请仅通过官方渠道下载。
+- 按现状提供，不附带任何明示或默示担保。
 
 ### 官方渠道
 
@@ -374,15 +310,16 @@ Vault Guard 通过 Progressive Web App（PWA）方式为 iOS 用户提供服务�
 
 ### Vault Guard について
 
-**Vault Guard** は、端末内のデータ保護、ユーザー自身によるリカバリーフレーズの管理、端末側での暗号化を重視して設計されたモバイル暗号資産ウォレットアプリです。
+**Vault Guard** は暗号資産ウォレットアプリではなく、リカバリーフレーズを端末ローカルで暗号化して保管する **Seed Vault** です。
 
-当初は個人利用および少数のユーザー向けに開発され、**v3.17.8 より GitHub Releases を通じた一般公開**を開始しました。
+ウォレット接続やトランザクション送信は行わず、主要ウォレット規格に合わせた入力枠を提供します。該当ウォレットを使っていなくても、12語または24語のフレーズを対応欄へ入力して暗号化できます。
 
-Vault Guard は無料で提供されています。
+- **12語対応：** MetaMask、Trust Wallet、Ledger、Phantom、TokenPocket
+- **24語対応：** D'CENT
+
+本プロジェクトは無料で提供されており、投資家なしの**個人開発**として始まり、当初は外部公開を想定していませんでした。そのため iOS PWA は商用ドメインではなく `duckdns.org` を利用しています。
 
 ### セキュリティアーキテクチャ
-
-Vault Guard は、ユーザー端末内の重要なウォレット復元情報を保護するため、以下の暗号技術を採用しています。
 
 | 技術 | 用途 |
 |---|---|
@@ -393,21 +330,13 @@ Vault Guard は、ユーザー端末内の重要なウォレット復元情報�
 | IV / Nonce | 暗号化処理に使用する一意のパラメータ |
 | GCM Authentication Tag | 不正なデータ改ざんの検証 |
 
-#### ローカル暗号化と復号
+#### ローカル暗号化とプライバシー
 
-- シードフレーズの暗号化および復号は、ユーザーの端末内で実行されます。
-- シードフレーズの平文がサーバーへ送信されることはありません。
-- 暗号化されたシードフレーズデータもサーバーへ送信されません。
-- 重要なシードフレーズ情報は、ユーザー自身の端末内で管理されます。
+- 暗号化・復号はすべてユーザー端末内で実行されます。
+- 平文・暗号化済みフレーズともにサーバーへ送信されません。
+- アプリのインストール時にいかなる権限も要求せず、データの収集・保存も行いません。
 
-#### プライバシーとサーバーデータの取り扱い
-
-- Vault Guard は GPS 座標やユーザーの実際の位置情報を収集しません。
-- サーバーでは、インストール統計のために Android APK や PWA などのインストール形式を分類する場合があります。
-- Web インストールはサーバーログ上で `Unknown` として記録される場合があります。
-- インストール形式の分類はシードフレーズの処理とは独立しており、シードフレーズデータの送信を意味するものではありません。
-
-### ダウンロードとリリース
+### ダウンロード
 
 <p>
   <a href="https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk">
@@ -422,42 +351,29 @@ Vault Guard は、ユーザー端末内の重要なウォレット復元情報�
 </p>
 
 - **Android APK：** [vault-guard.apk をダウンロード](https://github.com/vaultguard-inc/vault-guard/releases/download/Android/vault-guard.apk)
-- **Android リリース：** [Android Releases](https://github.com/vaultguard-inc/vault-guard/releases/tag/Android)
-- **iOS リリース：** [iOS Releases](https://github.com/vaultguard-inc/vault-guard/releases/tag/IOS)
-- **iOS PWA：** [Vault Guard を開く](https://pwa-vaultguard.duckdns.org/)
+- **iOS PWA：** [Vault Guard PWA を開く](https://pwa-vaultguard.duckdns.org/)
 
-### インストール方法
+### インストール手順
 
 **Android**
 
-1. 上記の公式リンクから APK ファイルをダウンロードします。
-2. Android 端末でダウンロードした APK ファイルを開きます。
-3. 表示された場合は、該当する提供元からのインストールを許可します。
-4. 初期設定を完了します。
+1. 上記公式リンクから `vault-guard.apk` をダウンロードします。
+2. APK を開き、案内に従って提供元からのインストールを許可します。
+3. 初期設定を完了します。
 
 **iOS（PWA）**
 
-Vault Guard は Progressive Web App（PWA）方式で iOS に対応しています。
+1. Safari で [Vault Guard PWA](https://pwa-vaultguard.duckdns.org/) を開きます。
+2. **共有**ボタンをタップします。
+3. **ホーム画面に追加**を選択します。
+4. 右上の**追加**をタップしてインストールを完了し、ホーム画面から起動します。
 
-1. iPhone または iPad で Safari を開きます。
-2. [Vault Guard 公式 PWA](https://pwa-vaultguard.duckdns.org/) にアクセスします。
-3. Safari の共有ボタンをタップします。
-4. **ホーム画面に追加**を選択します。
-5. 右上の追加をタップしてインストールを完了します。
-6. ホーム画面から Vault Guard を起動します。
+### セキュリティ注意事項と免責事項
 
-### 主な機能
-
-- **Wallets** — ウォレット復元情報の登録と管理。
-- **Seed Vault** — 保存された復元情報の安全な確認と管理。
-- **Backup & Guide** — バックアップファイルのエクスポート・インポートおよび利用ガイド。
-
-### セキュリティに関する注意事項
-
-- シードフレーズやパスワードを他人と共有しないでください。
-- 端末およびバックアップファイルを安全に管理してください。
-- 必ず公式配布リンクからアプリをダウンロードしてください。
-- 本アプリケーションは現状有姿で提供され、いかなる明示的または黙示的な保証も伴いません。
+- シードフレーズやパスワードを他人に共有しないでください。
+- 端末とバックアップファイルを安全に管理してください。
+- 公式リンクのみから入手してください。
+- 明示・黙示を問わずいかなる保証もなく、現状有姿で提供されます。
 
 ### 公式チャンネル
 
